@@ -1,0 +1,30 @@
+# Virtual environment folders
+venv/
+venv39/
+env/
+.venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Project-specific artifacts
+project-P4-P5/checkpoints/
+project-P4-P5/logs/
